@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: session_summary
+    description: "Per-session summary joined from input models."
+    columns:
+      - name: session_id
+        description: "Unique identifier for a session."
+        tests:
+          - not_null
+          - unique
+          - relationships:
+              to: ref("session_timestamp")
+              field: session_id

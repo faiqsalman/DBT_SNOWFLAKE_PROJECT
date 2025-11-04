@@ -1,0 +1,12 @@
+name: snowflake_dbt_inputs
+version: "1.0"
+config-version: 2
+
+# must match the profile name in ~/.dbt/profiles.yml
+profile: snowflake_dbt_inputs
+
+model-paths: ["models"]
+
+models:
+  snowflake_dbt_inputs:
+    +materialized: table
